@@ -1,0 +1,177 @@
+.title {
+    display: flex;
+    justify-content: center;
+}
+
+.allSubmit {
+    width: 70vw;
+    height: 30vh;
+    background-color: #F7F7F8;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 3vh;
+}
+
+#all {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.font {
+    font-size: 1.5rem;
+}
+
+.button {
+    padding: 1rem;
+    width: 16rem;
+    font-size: 1.3rem;
+    color: #DBF6DF;
+    background-color: #479859;
+    border: 0;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+}
+
+#openButton {
+    background-color: #2968BF;
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 80%;
+}
+
+#allSubmit2 {
+    width: 70vw;
+    height: 70vh;
+    background-color: #F7F7F8;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 3vh;
+    justify-self: center;
+}
+
+#allinputs {
+    display: flex;
+    flex-direction: column;
+    height: 55vh;
+    width: 60vw;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+#select {
+    height: 2.5rem;
+    width: 15rem;
+}
+
+#inputSubmit {
+    height: 8rem;
+    width: 60vw;
+}
+
+.lable {
+    display: flex;
+    justify-self: end;
+}
+
+#submit {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#usepassword {
+    display: flex;
+    justify-self: center;
+    margin-top: 20vh;
+}
+
+#listbuttons {
+    display: flex;
+    flex-direction: column;
+    width: 60vw;
+    align-items: center;
+}
+
+.buttonop {
+    padding: 0.4rem;
+    width: 5rem;
+    border: solid 0.01rem;
+    border-radius: 0.3rem;
+    background-color: rgb(211, 181, 181);
+}
+
+#buttonall {
+    background-color: #2667C0;
+    color: white;
+}
+
+#buttonslist {
+    display: flex;
+    gap: 2px;
+}
+
+#table {
+    margin-top: 1rem;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: solid 1px;
+}
+
+th {
+    background-color: #E8E9ED;
+}
+
+td {
+    padding: 1rem;
+}
+
+#allSubmit3 {
+    width: 70vw;
+    background-color: #F7F7F8;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3vh;
+    justify-self: center;
+}
+
+#woerng {
+    background-color: #F5DEDF;
+    padding: 1rem;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+}
+
+#exist {
+    background-color: #F5DEDF;
+    padding: 1rem;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+}
+
+.buttonop:hover{
+    background-color: white
+}
+
+.buttonop:focus{
+    background-color: #2667C0;
+    color: white;
+}
