@@ -33,7 +33,7 @@ export async function checkPassword(password) {
                 role: "admin"
             },
                 process.env.JWT_SECRET,
-                { expiresIn: "72h" }
+                { expiresIn: "10h" }
             )
         }
     }

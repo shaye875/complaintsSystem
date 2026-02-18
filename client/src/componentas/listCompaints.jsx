@@ -12,13 +12,21 @@ function ListComplaints() {
                 "Content-Type": "application/json",
                 token: localStorage.getItem("token")
             }
-        })
+        })             
         const answer = await res.json()
-        setList(answer)
+        if(answer["false"] !== "token not good"){
+              setList(answer)
+        }else{
+            window.open("http://localhost:5173/")
+            window.close("http://localhost:5173/list")
+        }
     }
     if (list1.length === 0) {
         getList()
     }
+    useEffect(()=>{
+       getList()
+    },[selectBy])
     return (
         <div id='allSubmit3'>
             <h1>רשימת תלונות</h1>
